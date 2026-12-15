@@ -1,0 +1,16 @@
+export const colors = {
+  green: '#176B4D',
+  greenDark: '#124F3A',
+  greenPale: '#E8F4EE',
+  ink: '#17231E',
+  body: '#5E6B64',
+  muted: '#8B9690',
+  line: '#E8EDE9',
+  canvas: '#F6F8F6',
+  white: '#FFFFFF',
+  orange: '#E88A3A',
+  orangePale: '#FFF2E5',
+  red: '#C6534E',
+  redPale: '#FCEDEC',
+  map: '#E8EFE7',
+};
